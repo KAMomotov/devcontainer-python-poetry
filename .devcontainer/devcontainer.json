@@ -1,0 +1,6 @@
+{
+  "name": "Python + Poetry",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+}
